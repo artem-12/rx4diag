@@ -1,0 +1,22 @@
+Контрольные суммы поставки rx4diag (сборка от 11.12.2026)
+
+Архив, который выдаётся после оплаты:
+7C969F35ECA9CBF53B9B40A552459069FB7ADB4501A9615F06FC2536FF86C9B9  rx4diag-sale-win-x86.zip   872 138 байт (851,7 КиБ)
+
+Файлы внутри архива:
+A3A5FF32CABFA49C7DAD34972A0D66B9800F874F8B508892877D02EF456B47E7  rx4diag.exe                          1 478 222 байт
+61AD37A9A1BE69C26E109C68BDF86E240615A9E8982C64761A43215125145C58  README.md                              56 013 байт
+AB320C61B04D14E8F13D37E35783CD83D97B5019F95F7D706659EBD1C9027651  НАЧНИ-ЗДЕСЬ.txt                         5 887 байт
+B303D6A96EC2CE76A9A948859DCB4D27B52F3EF9D8A7131C939D3AFC6B28F9B8  ПЕРЕНОС-НА-ДРУГОЙ-ПК.md                12 566 байт
+F70A748F5C588E7B0652D2C0D99214D0D28E09771E756517AE3E718845824CEA  check_env.ps1                             9 200 байт
+7F508FD5B9CDC63F25A6048A312E115BC2E7E9204FCFFD4DB7979202E41A8015  setup_driver.ps1                         12 553 байт
+E10A3C95C761EDB2A8A236A56B0F8B225991D3C21D61EB481FF4CCC78090AA14  driver\opta_j2534_0404_tactrix.dll      323 648 байт
+7C596E3960CC406A3BFDE33A895EB828980F2E96B7D74EAE2EAEE870A4275649  driver\opta_j2534_0404.cat                8 563 байт
+8DF303BA9574FBE85FF44507D1CB7420E83437F2F8F53BA79F700592244B69EF  driver\opta_j2534_0404.inf                  970 байт
+A9D7732A3C3DE09F0601A7FA2555093DCB49F08E2FC62A86091461F0F38393ED  driver\vcruntime140.dll                  91 216 байт
+
+Проверка в PowerShell:
+    (Get-FileHash .\rx4diag-sale-win-x86.zip -Algorithm SHA256).Hash
+
+В архиве лежит свой файл КОНТРОЛЬНЫЕ-СУММЫ.txt — по нему проверяются файлы
+после распаковки. Если суммы не совпадают, напишите в Issues.
